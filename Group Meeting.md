@@ -1,3 +1,19 @@
+# 2014.10.13
+
+
+
+
+# 2014.10.08
+find tuition problem
+
+# 2014.10.06
+class
+
+# 2014.10.01
+Interrupted by tornado warning twice！！！！ Everything moved to next meeting...
+
+
+# 2014.09.29
 #  Project Idea
 Road Trip Planner 
 
