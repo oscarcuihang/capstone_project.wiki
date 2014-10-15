@@ -1,3 +1,9 @@
+# 2014.10.15
+1. decide to use text store the logs into the database and use varchar to limit the every comments
+2. create ERD
+3.topic for next meeting(with Dale)
+  1) how far should we go at the end of capstone 1 for our project? (Demo?)
+
 # 2014.10.13
 main content:
      1.make three main routes as demo(Seattle to San Diego, Boston to Key West, Chicago to LA(Route 66))
