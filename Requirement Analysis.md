@@ -12,7 +12,8 @@
 3. Starting point and terminal point set
 
 ## Zhongrong
-1. Q&A Section
+1. Post Question in Q&A Section
+2. Unlimited Answers on Question
 
 #Unfunctional Requirements
 ## Hang
