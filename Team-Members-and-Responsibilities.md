@@ -1,8 +1,29 @@
-Hang CUI (Team Lead)
+Data Collection
+Web Architecture
+Database Architecture
+ERD
+Web UI
+Web Server
+Maps Architecture
+Google Maps API
 
-Zhenni Hu
+# Hang CUI (Team Lead)
+* ERD
+* Data Collection
+* Database Architecture
+* Map Architecture
+* Web UI
+* Web Server
+* Google Maps API
+* Web Architecture
 
-Zhongrong JIAN
+# Zhenni Hu
+* ERD
 
-Bowei XU
+# Zhongrong JIAN
+
+
+# Bowei XU
+
+
 
