@@ -40,3 +40,4 @@
 ## Zhongrong
 1. Search for posts by categories, view points, keywords, username
 2. Valid email address for register
+3. No reply to Answers in Q&A
