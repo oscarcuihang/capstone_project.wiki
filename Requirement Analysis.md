@@ -3,8 +3,9 @@
 
 ## Zhenni
 1. Comments on others post
-2. Upload personal posts/photos,and users can set own specific tags for their post
-3. Setting category for views
+2. Upload personal posts/photos
+3. Users can set own specific tags for their post(facilitate for searching)
+4. Setting category for spot views(like National Park...)
 
 ## Bowei
 1. User register
@@ -29,7 +30,7 @@
 
 ## Bowei
 1. words limitation for comments
-2. photo size limitation
+2. photo size limitation(store URL in the database)
 3. Communication functions like Question and Answers are only accessible to registered users
  
 ## Zhongrong
