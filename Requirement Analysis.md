@@ -36,3 +36,4 @@
 3. Communication functions like Question and Answers are only accessible to registered users
  
 ## Zhongrong
+1. Guests are not permitted to view Q&A section
