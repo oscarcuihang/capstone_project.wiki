@@ -14,6 +14,8 @@
 ## Zhongrong
 1. Post Question in Q&A Section
 2. Unlimited Answers on Question
+3. Contact Administrator via Website Form
+4. Verify Email address via email sent from server
 
 #Unfunctional Requirements
 ## Hang
