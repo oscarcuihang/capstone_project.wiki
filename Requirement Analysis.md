@@ -30,5 +30,6 @@
 ## Bowei
 1. words limitation for comments
 2. photo size limitation
-
+3. Communication functions like Question and Answers are only accessible to registered users
+ 
 ## Zhongrong
