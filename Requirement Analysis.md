@@ -3,14 +3,14 @@
 
 ## Zhenni
 1. Comments on others post
-2. Upload personal post/photos (User Limitation)
-3. 
+2. Upload personal posts/photos,and users can set own specific tags for their post
+3. Setting category for views
 
 ## Bowei
 1. User register
 2. Comments on specific view points
 3. Starting point and terminal point set
-4. Home page for users
+4. Home page for users to view their posts and albums
 
 ## Zhongrong
 1. Post Question in Q&A Section
@@ -24,6 +24,7 @@
 
 ## Zhenni
 1. Limitation of largest searching area around the path 
+2. Anyone want to upload things have to register an account first
 
 ## Bowei
 1. words limitation for comments
