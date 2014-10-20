@@ -5,7 +5,7 @@
 1. Comments on others post
 2. Upload personal posts/photos
 3. Users can set own specific tags for their post(facilitate for searching)
-4. Setting category for spot views(like National Park...)
+4. Users can search through categories for spot views(like National Park...)
 5. Users can add new locations
 6. Comments can be nested
 
