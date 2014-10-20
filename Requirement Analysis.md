@@ -20,6 +20,7 @@
 
 
 ## Bowei
-
+1. words limitation for comments
+2. photo size limitation
 
 ## Zhongrong
