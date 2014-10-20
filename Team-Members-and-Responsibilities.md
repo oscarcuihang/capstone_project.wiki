@@ -20,6 +20,10 @@
 
 # Zhenni Hu
 * ERD
+* Database Architecture
+* Web UI
+* Web Server
+* Google Maps API
 
 # Zhongrong JIAN
 * Web Architecture
