@@ -7,6 +7,7 @@
 
 # Bowei
 1. Comments on specific view points
-2. user register
-
+2. User register
+3. Starting point and terminal point set
+4.
 # Zhongrong
