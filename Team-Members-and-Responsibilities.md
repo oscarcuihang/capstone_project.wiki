@@ -22,7 +22,11 @@
 * ERD
 
 # Zhongrong JIAN
-
+* Web Architecture
+* Database Architecture
+* Web UI
+* Web Server
+* Google Maps API
 
 # Bowei XU
 * Database Architecture
