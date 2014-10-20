@@ -22,6 +22,7 @@
 3. Contact Administrator via Website Form
 4. Verify Email address via email sent from server
 5. Search posts
+6. Limited access on Q&A sections
 
 #Unfunctional Requirements
 ## Hang
@@ -36,4 +37,3 @@
 3. Communication functions like Question and Answers are only accessible to registered users
  
 ## Zhongrong
-1. Guests are not permitted to view Q&A section
