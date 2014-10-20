@@ -1,3 +1,7 @@
+# 2014.10.20
+1. Decide functional requirements and non-functional requirements
+2. Specify responsibilities of each member
+
 # 2014.10.15
 1. decide to use text store the logs into the database and use varchar to limit the every comments
 2. create ERD
