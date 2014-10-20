@@ -9,7 +9,7 @@
 ## Bowei
 1. User register
 2. Comments on specific view points
-3. Starting point and terminal point set
+3. Starting point and terminal point set for travel line and surround view search
 4. Home page for users to view their posts and albums
 
 ## Zhongrong
