@@ -23,7 +23,7 @@
 
 ## Zhongrong
 1. Post Question in Q&A Section
-2. Unlimited Answers on Question
+2. Post Answers on Question
 3. Contact Administrator via Website Form
 4. Verify Email address via email sent from server
 5. Search for posts by categories, keywords, username, and view points
@@ -41,4 +41,4 @@
 3. Communication functions like Question and Answers are only accessible to registered users
  
 ## Zhongrong
-1. Guests are not permitted to view Q&A section
+1. The number of Answers in Q&A sections is unlimited for each user
