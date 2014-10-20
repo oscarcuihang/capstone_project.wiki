@@ -21,7 +21,9 @@ Google Maps API
 * ERD
 
 # Zhongrong JIAN
-
+* Database Architecture
+* Google Maps API
+* Data Collection
 
 # Bowei XU
 
