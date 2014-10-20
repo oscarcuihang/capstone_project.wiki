@@ -1,11 +1,11 @@
-Data Collection
-Web Architecture
-Database Architecture
-ERD
-Web UI
-Web Server
-Maps Architecture
-Google Maps API
+*Data Collection
+*Web Architecture
+*Database Architecture
+*ERD
+*Web UI
+*Web Server
+*Maps Architecture
+*Google Maps API
 
 # Hang CUI (Team Lead)
 * ERD
