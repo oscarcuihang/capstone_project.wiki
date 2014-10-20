@@ -26,7 +26,7 @@
 2. Unlimited Answers on Question
 3. Contact Administrator via Website Form
 4. Verify Email address via email sent from server
-5. Search posts
+5. Search for posts by categories, keywords, username, and view points
 
 #Unfunctional Requirements
 ## Hang
