@@ -26,6 +26,7 @@
 * Google Maps API
 
 # Zhongrong JIAN
+* Data Collection
 * Web Architecture
 * Database Architecture
 * Web UI
