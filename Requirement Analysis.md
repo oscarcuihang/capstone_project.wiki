@@ -30,6 +30,9 @@
 
 #Unfunctional Requirements
 ## Hang
+1. 2-3 generated routes
+2. 0-50 miles both sides of the road
+3. categories of visit places
 
 ## Zhenni
 1. Limitation of largest searching area around the path 
