@@ -36,5 +36,5 @@
 * Database Architecture
 * Google Maps API
 * Data Collection
-
-
+* Web UI
+* Maps Architecture
