@@ -23,7 +23,7 @@
 ## Hang
 
 ## Zhenni
-
+1. Limitation of largest searching area around the path 
 
 ## Bowei
 1. words limitation for comments
