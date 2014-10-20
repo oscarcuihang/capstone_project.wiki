@@ -11,6 +11,7 @@
 2. Comments on specific view points
 3. Starting point and terminal point set for travel line and surround view search
 4. Home page for users to view their posts and albums
+5. The covering view scope can be set by users 
 
 ## Zhongrong
 1. Post Question in Q&A Section
