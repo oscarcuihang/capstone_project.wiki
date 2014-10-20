@@ -9,6 +9,5 @@
 1. User register
 2. Comments on specific view points
 3. Starting point and terminal point set
-4. 
 
 # Zhongrong
