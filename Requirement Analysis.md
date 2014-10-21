@@ -29,7 +29,7 @@
 5. Search for posts by categories, keywords, username, and view points
 6. Users can create, edit, or delete their posts
 
-#Unfunctional Requirements
+#nonfunctional Requirements
 ## Hang
 1. 2-3 generated routes
 2. 0-50 miles both sides of the road
@@ -46,3 +46,6 @@
  
 ## Zhongrong
 1. The number of Answers in Q&A sections is unlimited for each user
+2. No reply/comments to Answers in Q&A
+3. Valid Email should be provided to register
+4. User cannot create new categories
