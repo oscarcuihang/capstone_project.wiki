@@ -13,14 +13,12 @@
    1) how far should we go at the end of capstone 1 for our project? (Demo?)
 
 # 2014.10.13
-main content:
-     1.make three main routes as demo(Seattle to San Diego, Boston to Key West, Chicago to LA(Route 66))
-     2.search views, like national park and interesting spots,
-     3.setting multiple categories for spots, keywords for logs
-     4.users can upload their own photos, travel logs and comments
-     5.plan to create database for storing coordinates of spots, link of the images, logs, comments, users and so          on 
-
-Meeting time with Dale: 6:00 pm Thursday,Oct 16
+1. make three main routes as demo(Seattle to San Diego, Boston to Key West, Chicago to LA(Route 66))
+2. search views, like national park and interesting spots,
+3. setting multiple categories for spots, keywords for logs
+4. users can upload their own photos, travel logs and comments
+5. plan to create database for storing coordinates of spots, link of the images, logs, comments, users and so          on 
+6. Discuss about meeting time with Dale: 6:00 pm Thursday,Oct 16
 
 # 2014.10.08
 find tuition problem
