@@ -1,3 +1,7 @@
+# 2014.10.21
+1. Meet with Dale Musser
+2. Discuss individual research paper topic, make plan for this semester before doing the presentation(google doc)
+
 # 2014.10.20
 1. Decide functional requirements and non-functional requirements
 2. Specify responsibilities of each member
