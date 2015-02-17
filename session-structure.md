@@ -1,0 +1,1 @@
+$_SESSION["user"]     -- this is the user id
