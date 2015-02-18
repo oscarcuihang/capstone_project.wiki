@@ -1,1 +1,1 @@
-$_SESSION["user"]     -- this is the user id
+$_SESSION["username"]     -- this is the user email
